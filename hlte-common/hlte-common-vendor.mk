@@ -50,7 +50,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/hlte-common/proprietary/vendor/etc/wifi/nvram_net.txt_muratafem1:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_muratafem1 \
     vendor/samsung/hlte-common/proprietary/vendor/etc/wifi/nvram_net.txt_semco3rd:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_semco3rd \
     vendor/samsung/hlte-common/proprietary/vendor/etc/wifi/nvram_net.txt_wisol:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_wisol \
-    vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QL_libTsAe.so \
+    vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/libTsAe_C13QL.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libTsAf.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QL_libTsAf.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libTs_J_Accm.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QL_libTs_J_Accm.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libTs_J_Awb.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QL_libTs_J_Awb.so \
@@ -72,7 +72,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libchromatix_s5k3l2xx_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QL_libchromatix_s5k3l2xx_snapshot.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libchromatix_s5k3l2xx_uhd_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QL_libchromatix_s5k3l2xx_uhd_video.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QL_libchromatix_s5k3l2xx_zslshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QL_libchromatix_s5k3l2xx_zslshot.so \
-    vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QS_libTsAe.so \
+    vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/libTsAe_C13QS.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libTsAf.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QS_libTsAf.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libTs_J_Accm.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QS_libTs_J_Accm.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libTs_J_Awb.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QS_libTs_J_Awb.so \
@@ -94,10 +94,10 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libchromatix_imx135_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QS_libchromatix_imx135_snapshot.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libchromatix_imx135_uhd_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QS_libchromatix_imx135_uhd_video.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/C13QS_libchromatix_imx135_zslshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/C13QS_libchromatix_imx135_zslshot.so \
-    vendor/samsung/hlte-common/proprietary/vendor/lib/D13QL_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/D13QL_libTsAe.so \
+    vendor/samsung/hlte-common/proprietary/vendor/lib/D13QL_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/libTsAe_D13QL.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/D13QL_libTs_J_Accm.so:$(TARGET_COPY_OUT_VENDOR)/lib/D13QL_libTs_J_Accm.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/D13QL_libTs_J_Awb.so:$(TARGET_COPY_OUT_VENDOR)/lib/D13QL_libTs_J_Awb.so \
-    vendor/samsung/hlte-common/proprietary/vendor/lib/D13QS_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/D13QS_libTsAe.so \
+    vendor/samsung/hlte-common/proprietary/vendor/lib/D13QS_libTsAe.so:$(TARGET_COPY_OUT_VENDOR)/lib/libTsAe_D13QS.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/D13QS_libTs_J_Accm.so:$(TARGET_COPY_OUT_VENDOR)/lib/D13QS_libTs_J_Accm.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/D13QS_libTs_J_Awb.so:$(TARGET_COPY_OUT_VENDOR)/lib/D13QS_libTs_J_Awb.so \
     vendor/samsung/hlte-common/proprietary/vendor/lib/D13QS_libchromatix_imx135_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/D13QS_libchromatix_imx135_common.so \
